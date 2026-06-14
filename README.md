@@ -7,13 +7,13 @@ Open a terminal in the correct folde
 ### Step3 🚀 Then run:
 run like this 
 
-py run_js.py tests\test1.js
-py run_js.py tests\test2.js
-py run_js.py tests\test3.js
-py run_js.py tests\test4.js
-py run_js.py tests\test5.js
-py run_js.py tests\edge_test.js
-py run_js.py tests\stress_test.js
+py run_js.py tests\test1.js <br>
+py run_js.py tests\test2.js <br>
+py run_js.py tests\test3.js <br>
+py run_js.py tests\test4.js <br>
+py run_js.py tests\test5.js <br>
+py run_js.py tests\edge_test.js <br>
+py run_js.py tests\stress_test.js <br>
 
 
 ### Test Cases
